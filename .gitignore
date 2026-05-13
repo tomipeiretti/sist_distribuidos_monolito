@@ -1,0 +1,36 @@
+# Entorno virtual
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Variables de entorno / credenciales
+.env
+.env.*
+
+# IDEs
+.idea/
+.vscode/
+
+# MySQL / bases locales
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+logs/
+
+# Locust
+locust*.log
+locust_stats*.csv
+locust_failures*.csv
+locust_exceptions*.csv
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
